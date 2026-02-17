@@ -1,0 +1,51 @@
+Timestamp,Source_IP,Destination_IP,Event_Type,Severity,Message,Status
+03-11-2025 09:00,192.168.1.95,10.0.0.20,Phishing Email Detected,Low,Phishing Email Detected event detected from 192.168.1.95 targeting 10.0.0.20.,Resolved
+03-11-2025 09:04,192.168.1.27,10.0.0.26,Privilege Escalation,High,Privilege Escalation event detected from 192.168.1.27 targeting 10.0.0.26.,Closed
+03-11-2025 09:10,192.168.1.24,10.0.0.9,Configuration Change,Low,Configuration Change event detected from 192.168.1.24 targeting 10.0.0.9.,Resolved
+03-11-2025 09:03,192.168.1.194,10.0.0.19,Privilege Escalation,Info,Privilege Escalation event detected from 192.168.1.194 targeting 10.0.0.19.,Closed
+03-11-2025 09:12,192.168.1.157,10.0.0.6,Suspicious File Download,High,Suspicious File Download event detected from 192.168.1.157 targeting 10.0.0.6.,Closed
+03-11-2025 09:20,192.168.1.75,10.0.0.19,Privilege Escalation,High,Privilege Escalation event detected from 192.168.1.75 targeting 10.0.0.19.,Closed
+03-11-2025 09:06,192.168.1.24,10.0.0.15,DDoS Attempt,Low,DDoS Attempt event detected from 192.168.1.24 targeting 10.0.0.15.,Unresolved
+03-11-2025 09:28,192.168.1.119,10.0.0.29,Database Query Anomaly,Medium,Database Query Anomaly event detected from 192.168.1.119 targeting 10.0.0.29.,Closed
+03-11-2025 09:32,192.168.1.35,10.0.0.22,Data Exfiltration,Critical,Data Exfiltration event detected from 192.168.1.35 targeting 10.0.0.22.,Unresolved
+03-11-2025 09:18,192.168.1.154,10.0.0.8,Firewall Denied,Medium,Firewall Denied event detected from 192.168.1.154 targeting 10.0.0.8.,Unresolved
+03-11-2025 09:30,192.168.1.109,10.0.0.19,Malware Alert,Low,Malware Alert event detected from 192.168.1.109 targeting 10.0.0.19.,Under Review
+03-11-2025 09:33,192.168.1.37,10.0.0.3,Database Query Anomaly,High,Database Query Anomaly event detected from 192.168.1.37 targeting 10.0.0.3.,Closed
+03-11-2025 09:24,192.168.1.5,10.0.0.6,Failed Login,Medium,Failed Login event detected from 192.168.1.5 targeting 10.0.0.6.,Under Review
+03-11-2025 09:13,192.168.1.71,10.0.0.30,Unusual Outbound Traffic,Info,Unusual Outbound Traffic event detected from 192.168.1.71 targeting 10.0.0.30.,Closed
+03-11-2025 09:28,192.168.1.94,10.0.0.8,Malware Alert,Low,Malware Alert event detected from 192.168.1.94 targeting 10.0.0.8.,Closed
+03-11-2025 10:00,192.168.1.63,10.0.0.21,Database Query Anomaly,Low,Database Query Anomaly event detected from 192.168.1.63 targeting 10.0.0.21.,Unresolved
+03-11-2025 10:04,192.168.1.82,10.0.0.6,Malware Alert,Critical,Malware Alert event detected from 192.168.1.82 targeting 10.0.0.6.,Resolved
+03-11-2025 10:25,192.168.1.168,10.0.0.2,VPN Connection Established,Medium,VPN Connection Established event detected from 192.168.1.168 targeting 10.0.0.2.,Resolved
+03-11-2025 10:30,192.168.1.251,10.0.0.13,Firewall Denied,Medium,Firewall Denied event detected from 192.168.1.251 targeting 10.0.0.13.,Closed
+03-11-2025 10:35,192.168.1.191,10.0.0.20,Suspicious File Download,Info,Suspicious File Download event detected from 192.168.1.191 targeting 10.0.0.20.,Closed
+03-11-2025 10:00,192.168.1.42,10.0.0.17,VPN Connection Established,Low,VPN Connection Established event detected from 192.168.1.42 targeting 10.0.0.17.,Under Review
+03-11-2025 09:42,192.168.1.145,10.0.0.29,Brute Force Attack,Info,Brute Force Attack event detected from 192.168.1.145 targeting 10.0.0.29.,Resolved
+03-11-2025 10:06,192.168.1.251,10.0.0.27,Security Policy Violation,Critical,Security Policy Violation event detected from 192.168.1.251 targeting 10.0.0.27.,Under Review
+03-11-2025 10:32,192.168.1.54,10.0.0.25,Malware Alert,High,Malware Alert event detected from 192.168.1.54 targeting 10.0.0.25.,Closed
+03-11-2025 09:48,192.168.1.92,10.0.0.30,Successful Login,High,Successful Login event detected from 192.168.1.92 targeting 10.0.0.30.,Under Review
+03-11-2025 09:50,192.168.1.122,10.0.0.1,Unauthorized Access,High,Unauthorized Access event detected from 192.168.1.122 targeting 10.0.0.1.,Unresolved
+03-11-2025 09:26,192.168.1.243,10.0.0.2,Database Query Anomaly,High,Database Query Anomaly event detected from 192.168.1.243 targeting 10.0.0.2.,Resolved
+03-11-2025 11:15,192.168.1.67,10.0.0.18,Unusual Outbound Traffic,High,Unusual Outbound Traffic event detected from 192.168.1.67 targeting 10.0.0.18.,Unresolved
+03-11-2025 09:28,192.168.1.30,10.0.0.20,Malware Alert,Low,Malware Alert event detected from 192.168.1.30 targeting 10.0.0.20.,Resolved
+03-11-2025 10:27,192.168.1.175,10.0.0.24,Unusual Outbound Traffic,Info,Unusual Outbound Traffic event detected from 192.168.1.175 targeting 10.0.0.24.,Under Review
+03-11-2025 10:30,192.168.1.24,10.0.0.28,Ransomware Behavior,Low,Ransomware Behavior event detected from 192.168.1.24 targeting 10.0.0.28.,Under Review
+03-11-2025 09:31,192.168.1.74,10.0.0.8,DDoS Attempt,Info,DDoS Attempt event detected from 192.168.1.74 targeting 10.0.0.8.,Resolved
+03-11-2025 11:08,192.168.1.31,10.0.0.3,Brute Force Attack,Critical,Brute Force Attack event detected from 192.168.1.31 targeting 10.0.0.3.,Under Review
+03-11-2025 10:06,192.168.1.207,10.0.0.13,Security Policy Violation,Critical,Security Policy Violation event detected from 192.168.1.207 targeting 10.0.0.13.,Under Review
+03-11-2025 10:08,192.168.1.217,10.0.0.12,Data Exfiltration,Critical,Data Exfiltration event detected from 192.168.1.217 targeting 10.0.0.12.,Under Review
+03-11-2025 10:45,192.168.1.83,10.0.0.17,Successful Login,Medium,Successful Login event detected from 192.168.1.83 targeting 10.0.0.17.,Unresolved
+03-11-2025 12:00,192.168.1.228,10.0.0.25,Ransomware Behavior,Low,Ransomware Behavior event detected from 192.168.1.228 targeting 10.0.0.25.,Unresolved
+03-11-2025 10:14,192.168.1.147,10.0.0.25,Privilege Escalation,High,Privilege Escalation event detected from 192.168.1.147 targeting 10.0.0.25.,Resolved
+03-11-2025 12:10,192.168.1.239,10.0.0.7,Phishing Email Detected,High,Phishing Email Detected event detected from 192.168.1.239 targeting 10.0.0.7.,Under Review
+03-11-2025 11:36,192.168.1.74,10.0.0.24,System Reboot,Medium,System Reboot event detected from 192.168.1.74 targeting 10.0.0.24.,Unresolved
+03-11-2025 09:40,192.168.1.252,10.0.0.30,System Reboot,Medium,System Reboot event detected from 192.168.1.252 targeting 10.0.0.30.,Resolved
+03-11-2025 11:44,192.168.1.243,10.0.0.20,Privilege Escalation,Info,Privilege Escalation event detected from 192.168.1.243 targeting 10.0.0.20.,Resolved
+03-11-2025 12:30,192.168.1.54,10.0.0.9,Phishing Email Detected,Info,Phishing Email Detected event detected from 192.168.1.54 targeting 10.0.0.9.,Unresolved
+03-11-2025 10:26,192.168.1.188,10.0.0.26,VPN Connection Established,Info,VPN Connection Established event detected from 192.168.1.188 targeting 10.0.0.26.,Unresolved
+03-11-2025 09:44,192.168.1.89,10.0.0.8,Database Query Anomaly,Info,Database Query Anomaly event detected from 192.168.1.89 targeting 10.0.0.8.,Under Review
+03-11-2025 09:45,192.168.1.232,10.0.0.24,Ransomware Behavior,Low,Ransomware Behavior event detected from 192.168.1.232 targeting 10.0.0.24.,Closed
+03-11-2025 12:04,192.168.1.188,10.0.0.11,Security Policy Violation,Info,Security Policy Violation event detected from 192.168.1.188 targeting 10.0.0.11.,Unresolved
+03-11-2025 12:08,192.168.1.38,10.0.0.25,Ransomware Behavior,High,Ransomware Behavior event detected from 192.168.1.38 targeting 10.0.0.25.,Unresolved
+03-11-2025 11:24,192.168.1.144,10.0.0.13,Configuration Change,High,Configuration Change event detected from 192.168.1.144 targeting 10.0.0.13.,Unresolved
+03-11-2025 09:49,192.168.1.85,10.0.0.21,Brute Force Attack,Critical,Brute Force Attack event detected from 192.168.1.85 targeting 10.0.0.21.,Unresolved

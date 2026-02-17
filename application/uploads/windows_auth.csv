@@ -1,0 +1,201 @@
+timestamp,hostname,event_id,event_type,username,src_ip,logon_type,status,message
+2025-09-09 20:43:17,win-server1,4624,SUCCESS_LOGIN,Kalaivani,126.149.132.80,Interactive,0x0,Special privileges assigned
+2025-09-15 04:53:02,win-server3,4672,FAILED_LOGIN,Kalaivani,145.103.87.50,Remote,0x0,An account was successfully logged on
+2025-09-12 07:40:27,win-server1,4634,SUCCESS_LOGIN,Administrator,30.135.228.16,Remote,0xc000006a,An account was successfully logged on
+2025-09-14 05:36:38,win-server3,4625,SUCCESS_LOGIN,John,124.254.38.47,Remote,0x0,User logoff
+2025-09-19 06:18:51,win-server2,4624,PRIV_ESC,Kalaivani,62.110.243.32,Network,0xc000006d,An account failed to log on
+2025-09-04 07:26:58,win-server3,4634,SUCCESS_LOGIN,Swetha,175.14.250.32,Interactive,0xc000006d,User logoff
+2025-09-14 02:15:23,win-server3,4624,SUCCESS_LOGIN,Swetha,206.147.29.24,Remote,0x0,An account was successfully logged on
+2025-09-08 14:53:50,win-server1,4624,SUCCESS_LOGIN,Swetha,16.204.40.92,Interactive,0xc000006d,User logoff
+2025-09-06 13:14:20,win-server2,4672,PRIV_ESC,Administrator,4.110.50.51,Remote,0xc000006d,An account was successfully logged on
+2025-09-18 10:05:23,win-server2,4625,SUCCESS_LOGIN,Kalaivani,234.189.7.59,Interactive,0xc000006d,Special privileges assigned
+2025-09-23 19:22:25,win-server3,4624,FAILED_LOGIN,Kalaivani,116.224.69.191,Interactive,0x0,Special privileges assigned
+2025-09-04 13:21:32,win-server2,4624,FAILED_LOGIN,Swetha,143.14.145.189,Network,0xc000006d,User logoff
+2025-09-03 20:38:07,win-server3,4672,LOGOFF,Kalaivani,250.6.160.88,Remote,0x0,An account was successfully logged on
+2025-09-22 01:14:06,win-server1,4625,SUCCESS_LOGIN,Kalaivani,164.36.214.103,Network,0xc000006d,An account failed to log on
+2025-09-12 05:25:56,win-server2,4634,PRIV_ESC,Swetha,1.20.64.121,Network,0x0,An account failed to log on
+2025-09-06 02:42:36,win-server2,4634,PRIV_ESC,Kalaivani,110.33.53.21,Remote,0x0,An account failed to log on
+2025-09-18 08:46:04,win-server3,4624,PRIV_ESC,Kalaivani,51.14.171.186,Interactive,0xc000006d,An account was successfully logged on
+2025-09-02 06:42:42,win-server2,4634,SUCCESS_LOGIN,Kalaivani,232.213.75.48,Interactive,0xc000006d,Special privileges assigned
+2025-09-01 04:38:21,win-server1,4634,FAILED_LOGIN,Administrator,88.48.71.218,Interactive,0xc000006d,Special privileges assigned
+2025-09-10 03:40:05,win-server1,4625,FAILED_LOGIN,John,230.55.103.214,Network,0x0,An account failed to log on
+2025-09-05 11:13:35,win-server3,4625,FAILED_LOGIN,Kalaivani,66.217.157.27,Remote,0xc000006a,User logoff
+2025-09-22 19:03:50,win-server2,4672,FAILED_LOGIN,Kalaivani,24.157.230.24,Interactive,0xc000006a,User logoff
+2025-09-13 15:03:58,win-server2,4634,FAILED_LOGIN,Swetha,153.166.195.34,Remote,0xc000006a,An account was successfully logged on
+2025-09-07 18:04:39,win-server3,4672,FAILED_LOGIN,John,163.12.251.177,Network,0xc000006a,User logoff
+2025-09-02 09:38:23,win-server2,4634,SUCCESS_LOGIN,Kalaivani,29.88.223.192,Interactive,0xc000006a,Special privileges assigned
+2025-09-01 06:15:48,win-server2,4625,FAILED_LOGIN,John,76.83.197.127,Remote,0xc000006d,An account failed to log on
+2025-09-21 00:44:16,win-server1,4624,SUCCESS_LOGIN,Administrator,3.107.157.30,Network,0x0,User logoff
+2025-09-16 14:10:53,win-server3,4625,SUCCESS_LOGIN,Kalaivani,78.154.148.162,Interactive,0xc000006a,An account failed to log on
+2025-09-08 00:12:30,win-server3,4672,FAILED_LOGIN,Administrator,128.210.81.40,Interactive,0xc000006a,User logoff
+2025-09-18 20:55:10,win-server3,4672,SUCCESS_LOGIN,Swetha,102.69.226.143,Remote,0xc000006d,User logoff
+2025-09-19 11:01:18,win-server1,4672,LOGOFF,Swetha,127.3.164.53,Remote,0xc000006d,User logoff
+2025-09-20 23:08:14,win-server3,4625,LOGOFF,Swetha,170.72.112.29,Network,0x0,An account failed to log on
+2025-09-10 13:20:32,win-server2,4624,SUCCESS_LOGIN,Kalaivani,96.8.126.9,Remote,0xc000006d,User logoff
+2025-09-06 12:56:09,win-server2,4634,SUCCESS_LOGIN,John,64.208.52.24,Interactive,0xc000006a,An account failed to log on
+2025-09-17 20:00:29,win-server1,4634,LOGOFF,Administrator,158.51.170.5,Network,0x0,User logoff
+2025-09-16 18:15:34,win-server3,4672,LOGOFF,Swetha,147.37.17.163,Remote,0xc000006d,Special privileges assigned
+2025-09-03 14:58:17,win-server2,4625,FAILED_LOGIN,John,144.210.107.25,Remote,0xc000006d,User logoff
+2025-09-10 23:07:14,win-server1,4625,FAILED_LOGIN,Swetha,34.40.96.47,Remote,0xc000006a,Special privileges assigned
+2025-09-13 03:24:16,win-server2,4672,SUCCESS_LOGIN,Administrator,84.181.87.42,Remote,0x0,An account was successfully logged on
+2025-09-02 11:23:28,win-server1,4625,PRIV_ESC,Administrator,62.229.234.34,Network,0x0,User logoff
+2025-09-08 02:24:29,win-server1,4625,SUCCESS_LOGIN,Swetha,208.175.163.155,Remote,0xc000006d,Special privileges assigned
+2025-09-21 20:23:32,win-server2,4634,FAILED_LOGIN,John,29.21.74.105,Remote,0xc000006d,Special privileges assigned
+2025-09-23 09:19:45,win-server3,4624,LOGOFF,Administrator,111.148.1.125,Network,0xc000006d,An account failed to log on
+2025-09-21 08:55:22,win-server2,4634,FAILED_LOGIN,Administrator,108.41.174.66,Remote,0x0,User logoff
+2025-09-23 19:49:47,win-server2,4624,FAILED_LOGIN,Administrator,7.51.100.70,Remote,0x0,User logoff
+2025-09-19 19:52:34,win-server2,4624,PRIV_ESC,Swetha,105.88.204.187,Remote,0xc000006a,User logoff
+2025-09-07 21:41:27,win-server1,4625,PRIV_ESC,John,212.45.107.218,Network,0xc000006d,An account failed to log on
+2025-09-08 18:15:29,win-server1,4624,LOGOFF,Kalaivani,227.69.35.124,Remote,0xc000006a,An account was successfully logged on
+2025-09-21 02:02:04,win-server1,4672,FAILED_LOGIN,Kalaivani,141.59.96.199,Network,0x0,Special privileges assigned
+2025-09-12 14:44:20,win-server1,4634,SUCCESS_LOGIN,John,104.103.190.160,Interactive,0xc000006a,User logoff
+2025-09-08 04:07:33,win-server2,4624,PRIV_ESC,Administrator,244.150.204.115,Remote,0x0,An account failed to log on
+2025-09-04 21:43:50,win-server1,4624,SUCCESS_LOGIN,John,10.197.226.217,Network,0xc000006d,Special privileges assigned
+2025-09-17 13:40:13,win-server1,4625,FAILED_LOGIN,Kalaivani,60.245.183.208,Interactive,0xc000006a,Special privileges assigned
+2025-09-23 20:27:48,win-server2,4625,PRIV_ESC,John,213.7.82.126,Interactive,0xc000006d,An account failed to log on
+2025-09-19 05:19:51,win-server3,4672,PRIV_ESC,John,225.12.118.184,Interactive,0xc000006a,Special privileges assigned
+2025-09-08 01:49:14,win-server3,4625,LOGOFF,Administrator,159.194.1.188,Remote,0xc000006d,User logoff
+2025-09-03 22:29:00,win-server1,4672,LOGOFF,Kalaivani,170.115.225.157,Network,0x0,Special privileges assigned
+2025-09-01 08:48:01,win-server3,4634,PRIV_ESC,Administrator,216.149.43.126,Network,0xc000006a,An account failed to log on
+2025-09-21 05:44:42,win-server1,4624,FAILED_LOGIN,John,44.112.154.249,Interactive,0x0,User logoff
+2025-09-08 19:50:32,win-server2,4624,SUCCESS_LOGIN,Swetha,199.73.103.153,Remote,0xc000006d,Special privileges assigned
+2025-09-21 22:12:45,win-server1,4634,LOGOFF,John,249.167.41.17,Remote,0xc000006d,An account failed to log on
+2025-09-21 13:52:08,win-server3,4625,LOGOFF,John,236.173.123.67,Interactive,0x0,Special privileges assigned
+2025-09-04 23:41:44,win-server2,4672,FAILED_LOGIN,Swetha,206.131.115.160,Interactive,0xc000006d,User logoff
+2025-09-01 10:14:09,win-server1,4624,SUCCESS_LOGIN,Swetha,4.82.182.107,Network,0xc000006d,An account was successfully logged on
+2025-09-04 22:38:36,win-server3,4624,SUCCESS_LOGIN,Swetha,88.17.161.58,Network,0x0,An account was successfully logged on
+2025-09-22 19:13:10,win-server1,4625,FAILED_LOGIN,John,58.113.135.140,Network,0xc000006a,An account failed to log on
+2025-09-15 10:40:47,win-server1,4625,FAILED_LOGIN,Swetha,213.234.23.196,Network,0xc000006a,User logoff
+2025-09-03 23:51:49,win-server2,4624,PRIV_ESC,Swetha,101.222.160.206,Network,0x0,An account failed to log on
+2025-09-23 19:37:24,win-server2,4625,LOGOFF,John,7.65.74.59,Remote,0xc000006d,An account failed to log on
+2025-09-10 22:12:02,win-server2,4625,FAILED_LOGIN,John,26.141.77.231,Remote,0x0,User logoff
+2025-09-06 13:44:31,win-server1,4672,LOGOFF,Administrator,61.70.44.174,Interactive,0xc000006a,Special privileges assigned
+2025-09-22 00:01:55,win-server2,4634,FAILED_LOGIN,Swetha,210.5.29.234,Interactive,0x0,Special privileges assigned
+2025-09-07 17:27:30,win-server1,4624,LOGOFF,Administrator,89.178.81.161,Network,0xc000006d,An account was successfully logged on
+2025-09-06 19:11:20,win-server2,4672,SUCCESS_LOGIN,Swetha,155.117.2.64,Remote,0x0,Special privileges assigned
+2025-09-01 11:56:28,win-server3,4625,PRIV_ESC,Swetha,8.128.31.127,Network,0x0,User logoff
+2025-09-09 05:44:12,win-server3,4634,FAILED_LOGIN,Administrator,181.160.229.219,Remote,0xc000006d,Special privileges assigned
+2025-09-12 17:26:06,win-server1,4624,LOGOFF,John,46.154.212.47,Remote,0xc000006a,User logoff
+2025-09-04 03:58:59,win-server2,4634,PRIV_ESC,Kalaivani,213.26.95.59,Interactive,0x0,User logoff
+2025-09-01 03:30:33,win-server3,4672,FAILED_LOGIN,Kalaivani,26.193.111.95,Remote,0xc000006d,An account was successfully logged on
+2025-09-17 11:50:59,win-server3,4634,LOGOFF,Swetha,177.30.11.139,Network,0x0,Special privileges assigned
+2025-09-23 21:42:12,win-server2,4625,PRIV_ESC,Kalaivani,70.252.218.111,Network,0xc000006a,An account failed to log on
+2025-09-10 20:08:15,win-server2,4672,PRIV_ESC,Swetha,35.17.79.59,Interactive,0x0,Special privileges assigned
+2025-09-04 16:57:52,win-server3,4624,SUCCESS_LOGIN,John,183.10.165.158,Interactive,0x0,User logoff
+2025-09-14 11:09:02,win-server1,4672,LOGOFF,Administrator,99.110.216.201,Interactive,0xc000006d,An account failed to log on
+2025-09-08 22:13:57,win-server1,4624,LOGOFF,John,191.31.204.166,Network,0xc000006a,Special privileges assigned
+2025-09-07 06:24:52,win-server2,4672,LOGOFF,Administrator,43.123.184.129,Network,0xc000006d,Special privileges assigned
+2025-09-13 15:32:59,win-server1,4634,SUCCESS_LOGIN,Kalaivani,14.93.208.125,Remote,0xc000006a,Special privileges assigned
+2025-09-02 22:30:24,win-server3,4625,PRIV_ESC,John,77.232.80.142,Network,0xc000006a,An account failed to log on
+2025-09-19 14:08:18,win-server1,4672,FAILED_LOGIN,John,74.123.198.8,Network,0xc000006d,Special privileges assigned
+2025-09-14 09:59:27,win-server1,4625,SUCCESS_LOGIN,John,57.134.24.77,Remote,0xc000006d,An account failed to log on
+2025-09-17 20:11:01,win-server2,4634,FAILED_LOGIN,Kalaivani,189.10.102.21,Network,0xc000006a,An account failed to log on
+2025-09-13 07:26:53,win-server3,4625,SUCCESS_LOGIN,Kalaivani,83.75.210.53,Remote,0xc000006a,An account failed to log on
+2025-09-06 23:55:22,win-server1,4624,SUCCESS_LOGIN,Swetha,63.133.210.27,Remote,0xc000006a,User logoff
+2025-09-17 06:01:50,win-server3,4672,FAILED_LOGIN,John,151.160.195.16,Interactive,0x0,User logoff
+2025-09-18 03:06:16,win-server3,4672,LOGOFF,Swetha,77.35.169.42,Remote,0x0,Special privileges assigned
+2025-09-18 11:59:23,win-server3,4634,LOGOFF,Swetha,240.64.202.163,Interactive,0x0,Special privileges assigned
+2025-09-09 14:19:43,win-server3,4624,FAILED_LOGIN,Kalaivani,81.3.139.117,Network,0x0,Special privileges assigned
+2025-09-09 02:25:52,win-server1,4672,SUCCESS_LOGIN,Swetha,205.66.12.128,Interactive,0x0,Special privileges assigned
+2025-09-05 03:58:35,win-server1,4625,SUCCESS_LOGIN,Swetha,213.202.196.107,Remote,0xc000006a,An account failed to log on
+2025-09-22 06:33:29,win-server2,4672,SUCCESS_LOGIN,Swetha,105.9.208.174,Network,0xc000006a,Special privileges assigned
+2025-09-05 11:57:36,win-server2,4625,SUCCESS_LOGIN,Administrator,17.166.64.51,Remote,0xc000006d,Special privileges assigned
+2025-09-10 19:58:03,win-server1,4625,FAILED_LOGIN,Kalaivani,204.113.131.100,Interactive,0xc000006d,An account failed to log on
+2025-09-03 18:24:53,win-server2,4672,LOGOFF,Kalaivani,254.242.74.249,Remote,0xc000006a,Special privileges assigned
+2025-09-19 13:56:24,win-server3,4624,FAILED_LOGIN,John,48.177.81.106,Network,0x0,Special privileges assigned
+2025-09-07 15:19:21,win-server1,4634,LOGOFF,John,205.134.17.160,Interactive,0x0,An account failed to log on
+2025-09-03 20:39:09,win-server3,4625,PRIV_ESC,Swetha,71.165.72.38,Interactive,0xc000006a,Special privileges assigned
+2025-09-18 12:58:29,win-server2,4624,SUCCESS_LOGIN,Kalaivani,130.183.192.166,Remote,0x0,Special privileges assigned
+2025-09-18 16:25:40,win-server2,4624,SUCCESS_LOGIN,Administrator,158.25.24.93,Network,0x0,User logoff
+2025-09-14 15:35:06,win-server3,4672,SUCCESS_LOGIN,John,97.126.112.249,Network,0x0,An account was successfully logged on
+2025-09-08 02:16:51,win-server3,4624,PRIV_ESC,Administrator,124.150.161.35,Network,0x0,An account failed to log on
+2025-09-09 10:08:47,win-server3,4634,SUCCESS_LOGIN,Administrator,77.101.217.106,Interactive,0x0,User logoff
+2025-09-21 00:23:21,win-server2,4625,FAILED_LOGIN,Administrator,183.218.175.129,Remote,0x0,An account failed to log on
+2025-09-07 22:03:01,win-server2,4625,LOGOFF,Kalaivani,88.238.61.175,Network,0xc000006d,Special privileges assigned
+2025-09-19 13:56:47,win-server2,4625,PRIV_ESC,Swetha,124.122.143.24,Network,0xc000006d,An account was successfully logged on
+2025-09-08 03:45:29,win-server1,4634,FAILED_LOGIN,Swetha,175.130.252.200,Interactive,0xc000006d,An account failed to log on
+2025-09-07 00:01:25,win-server1,4672,SUCCESS_LOGIN,Administrator,163.224.149.140,Remote,0xc000006d,An account failed to log on
+2025-09-12 19:44:54,win-server2,4624,FAILED_LOGIN,John,26.12.97.61,Remote,0xc000006d,An account failed to log on
+2025-09-03 11:50:45,win-server3,4634,LOGOFF,Administrator,200.170.12.214,Remote,0xc000006d,Special privileges assigned
+2025-09-09 07:57:04,win-server3,4672,LOGOFF,Swetha,68.44.64.245,Remote,0x0,An account failed to log on
+2025-09-21 23:12:34,win-server2,4634,PRIV_ESC,Swetha,194.198.86.119,Network,0xc000006a,An account failed to log on
+2025-09-12 06:23:02,win-server3,4634,SUCCESS_LOGIN,Administrator,195.103.50.108,Remote,0x0,Special privileges assigned
+2025-09-19 13:15:18,win-server2,4634,SUCCESS_LOGIN,Swetha,135.14.250.217,Remote,0x0,An account was successfully logged on
+2025-09-04 02:08:20,win-server1,4672,LOGOFF,Kalaivani,179.189.171.205,Network,0xc000006d,User logoff
+2025-09-09 07:05:10,win-server3,4672,FAILED_LOGIN,Administrator,98.60.178.16,Remote,0xc000006a,An account failed to log on
+2025-09-19 06:27:34,win-server2,4634,LOGOFF,John,222.191.66.166,Network,0xc000006a,An account was successfully logged on
+2025-09-17 03:59:40,win-server2,4624,FAILED_LOGIN,John,219.197.77.48,Remote,0xc000006d,An account failed to log on
+2025-09-15 04:50:05,win-server1,4625,PRIV_ESC,Swetha,21.211.136.92,Remote,0x0,Special privileges assigned
+2025-09-23 19:45:53,win-server2,4672,SUCCESS_LOGIN,Swetha,98.10.44.45,Remote,0xc000006d,An account was successfully logged on
+2025-09-09 02:27:52,win-server3,4634,LOGOFF,John,97.200.247.99,Interactive,0x0,Special privileges assigned
+2025-09-18 04:09:41,win-server1,4625,PRIV_ESC,Swetha,71.164.134.145,Interactive,0x0,User logoff
+2025-09-03 22:39:41,win-server1,4625,FAILED_LOGIN,John,142.18.240.61,Network,0xc000006a,Special privileges assigned
+2025-09-09 04:41:11,win-server1,4634,PRIV_ESC,John,170.10.35.197,Interactive,0xc000006a,An account was successfully logged on
+2025-09-22 19:43:18,win-server1,4634,SUCCESS_LOGIN,Administrator,147.200.13.150,Network,0xc000006a,User logoff
+2025-09-22 22:18:33,win-server2,4625,SUCCESS_LOGIN,Kalaivani,216.186.229.17,Interactive,0xc000006d,An account failed to log on
+2025-09-21 10:02:25,win-server1,4672,FAILED_LOGIN,Administrator,157.38.123.199,Network,0x0,An account failed to log on
+2025-09-09 03:50:29,win-server1,4634,SUCCESS_LOGIN,Kalaivani,127.219.171.98,Interactive,0x0,An account was successfully logged on
+2025-09-01 17:12:30,win-server2,4624,LOGOFF,Kalaivani,48.244.28.185,Interactive,0xc000006a,Special privileges assigned
+2025-09-10 00:37:13,win-server1,4624,PRIV_ESC,Kalaivani,28.144.193.41,Network,0xc000006d,An account failed to log on
+2025-09-23 03:26:49,win-server2,4634,PRIV_ESC,Kalaivani,34.202.82.112,Network,0xc000006d,An account was successfully logged on
+2025-09-13 19:48:45,win-server3,4672,SUCCESS_LOGIN,Swetha,127.202.143.129,Interactive,0x0,An account was successfully logged on
+2025-09-03 09:35:12,win-server1,4624,LOGOFF,Swetha,214.170.15.152,Network,0xc000006d,Special privileges assigned
+2025-09-20 10:08:56,win-server1,4625,SUCCESS_LOGIN,Kalaivani,79.112.47.17,Interactive,0xc000006a,An account was successfully logged on
+2025-09-03 07:10:10,win-server1,4625,LOGOFF,Administrator,27.60.78.112,Interactive,0xc000006d,An account was successfully logged on
+2025-09-22 11:42:36,win-server2,4624,LOGOFF,John,97.171.71.226,Network,0x0,User logoff
+2025-09-23 10:13:05,win-server3,4624,LOGOFF,Kalaivani,31.183.86.117,Interactive,0xc000006d,User logoff
+2025-09-11 21:11:35,win-server1,4625,PRIV_ESC,Administrator,107.1.210.104,Interactive,0xc000006d,User logoff
+2025-09-05 04:07:01,win-server1,4625,LOGOFF,Kalaivani,3.11.139.44,Interactive,0x0,User logoff
+2025-09-01 22:36:45,win-server1,4625,FAILED_LOGIN,Kalaivani,80.56.104.171,Remote,0xc000006d,Special privileges assigned
+2025-09-23 00:02:52,win-server1,4634,LOGOFF,Kalaivani,190.80.109.6,Remote,0xc000006a,An account was successfully logged on
+2025-09-23 00:50:06,win-server3,4634,LOGOFF,Administrator,236.200.208.20,Remote,0xc000006d,Special privileges assigned
+2025-09-07 20:22:12,win-server1,4624,PRIV_ESC,Administrator,81.87.93.76,Network,0xc000006a,An account failed to log on
+2025-09-11 19:03:05,win-server1,4672,LOGOFF,Administrator,15.176.89.219,Network,0x0,User logoff
+2025-09-23 09:40:04,win-server2,4634,PRIV_ESC,John,21.130.44.111,Remote,0xc000006a,An account was successfully logged on
+2025-09-01 13:18:46,win-server1,4672,FAILED_LOGIN,Swetha,6.114.61.108,Remote,0xc000006d,An account was successfully logged on
+2025-09-23 16:57:04,win-server1,4624,SUCCESS_LOGIN,Swetha,156.236.132.75,Remote,0x0,An account failed to log on
+2025-09-02 02:24:23,win-server2,4624,SUCCESS_LOGIN,Administrator,250.222.155.96,Remote,0x0,An account was successfully logged on
+2025-09-12 19:52:29,win-server3,4672,LOGOFF,Kalaivani,123.84.58.163,Remote,0x0,Special privileges assigned
+2025-09-16 13:02:39,win-server1,4624,PRIV_ESC,John,41.55.14.51,Interactive,0x0,An account was successfully logged on
+2025-09-18 02:47:49,win-server3,4672,SUCCESS_LOGIN,Administrator,75.208.134.197,Interactive,0x0,Special privileges assigned
+2025-09-14 04:16:03,win-server1,4634,PRIV_ESC,John,34.83.71.99,Remote,0xc000006a,User logoff
+2025-09-01 12:21:45,win-server3,4634,SUCCESS_LOGIN,Kalaivani,221.102.112.77,Interactive,0x0,Special privileges assigned
+2025-09-15 05:17:05,win-server2,4634,FAILED_LOGIN,John,221.249.86.18,Interactive,0xc000006d,An account was successfully logged on
+2025-09-10 18:25:05,win-server1,4624,PRIV_ESC,Administrator,16.145.70.83,Remote,0xc000006a,User logoff
+2025-09-06 02:42:41,win-server1,4672,LOGOFF,Administrator,200.123.65.32,Interactive,0xc000006d,User logoff
+2025-09-02 09:04:09,win-server1,4672,LOGOFF,John,105.53.243.113,Remote,0xc000006a,Special privileges assigned
+2025-09-02 02:16:36,win-server3,4634,SUCCESS_LOGIN,Kalaivani,61.80.241.196,Network,0xc000006a,User logoff
+2025-09-14 22:32:19,win-server2,4624,LOGOFF,Kalaivani,105.52.2.133,Interactive,0x0,User logoff
+2025-09-17 16:20:31,win-server3,4624,PRIV_ESC,Administrator,60.176.159.5,Remote,0xc000006a,Special privileges assigned
+2025-09-09 20:09:32,win-server3,4634,PRIV_ESC,John,172.141.203.34,Network,0xc000006a,User logoff
+2025-09-06 16:02:51,win-server1,4672,FAILED_LOGIN,John,101.65.13.219,Network,0x0,User logoff
+2025-09-06 20:04:43,win-server1,4634,FAILED_LOGIN,John,137.159.153.4,Network,0x0,An account was successfully logged on
+2025-09-16 01:02:14,win-server1,4624,SUCCESS_LOGIN,Swetha,30.123.1.52,Interactive,0xc000006a,An account was successfully logged on
+2025-09-14 00:39:20,win-server3,4625,LOGOFF,John,253.207.254.84,Remote,0xc000006d,Special privileges assigned
+2025-09-10 02:43:40,win-server1,4625,FAILED_LOGIN,Administrator,184.30.71.65,Interactive,0xc000006a,An account was successfully logged on
+2025-09-20 04:32:41,win-server3,4672,LOGOFF,Swetha,250.82.123.124,Network,0xc000006a,An account failed to log on
+2025-09-01 00:47:13,win-server1,4625,LOGOFF,John,121.25.139.49,Network,0x0,Special privileges assigned
+2025-09-20 12:49:07,win-server1,4625,SUCCESS_LOGIN,Kalaivani,191.231.239.233,Interactive,0xc000006d,An account was successfully logged on
+2025-09-09 19:52:11,win-server2,4634,PRIV_ESC,Swetha,125.235.47.131,Interactive,0xc000006d,An account failed to log on
+2025-09-11 00:08:03,win-server3,4672,FAILED_LOGIN,Kalaivani,154.237.130.12,Remote,0x0,An account was successfully logged on
+2025-09-17 20:59:07,win-server1,4672,LOGOFF,Administrator,16.177.85.209,Network,0xc000006a,An account failed to log on
+2025-09-23 23:57:53,win-server3,4672,FAILED_LOGIN,John,123.140.73.239,Network,0xc000006a,Special privileges assigned
+2025-09-01 23:22:30,win-server3,4672,LOGOFF,Swetha,121.223.38.173,Interactive,0xc000006d,User logoff
+2025-09-10 15:06:52,win-server2,4672,LOGOFF,Administrator,241.119.244.149,Network,0x0,User logoff
+2025-09-10 12:40:20,win-server1,4672,FAILED_LOGIN,Administrator,21.187.73.23,Interactive,0xc000006a,An account was successfully logged on
+2025-09-04 04:53:35,win-server1,4634,FAILED_LOGIN,Swetha,72.176.27.19,Interactive,0xc000006d,Special privileges assigned
+2025-09-03 05:49:54,win-server2,4625,PRIV_ESC,Administrator,36.114.156.235,Network,0xc000006d,An account was successfully logged on
+2025-09-22 00:56:22,win-server1,4624,FAILED_LOGIN,Kalaivani,18.44.3.238,Network,0xc000006d,An account failed to log on
+2025-09-16 20:15:53,win-server3,4672,FAILED_LOGIN,Kalaivani,86.31.30.42,Network,0xc000006a,An account failed to log on
+2025-09-08 21:31:48,win-server3,4672,SUCCESS_LOGIN,John,218.245.195.20,Network,0xc000006d,User logoff
+2025-09-04 09:36:26,win-server2,4634,SUCCESS_LOGIN,John,19.70.172.213,Network,0x0,An account was successfully logged on
+2025-09-12 00:05:18,win-server3,4624,FAILED_LOGIN,John,21.133.45.212,Network,0x0,User logoff
+2025-09-18 06:37:58,win-server2,4672,FAILED_LOGIN,Swetha,153.227.98.45,Remote,0x0,Special privileges assigned
+2025-09-03 18:27:41,win-server2,4624,PRIV_ESC,Kalaivani,58.163.15.244,Remote,0xc000006a,User logoff
+2025-09-12 00:16:02,win-server1,4672,FAILED_LOGIN,Kalaivani,220.53.144.175,Network,0xc000006d,An account was successfully logged on
+2025-09-08 06:54:19,win-server3,4672,SUCCESS_LOGIN,Kalaivani,57.210.2.106,Interactive,0xc000006d,An account was successfully logged on
+2025-09-12 07:49:19,win-server1,4634,LOGOFF,Administrator,109.148.100.199,Remote,0x0,An account was successfully logged on
+2025-09-21 07:23:39,win-server3,4672,FAILED_LOGIN,John,75.169.133.105,Network,0x0,An account failed to log on
+2025-09-12 13:29:29,win-server3,4624,PRIV_ESC,Kalaivani,156.98.196.36,Network,0xc000006d,User logoff
+2025-09-05 04:42:47,win-server3,4625,SUCCESS_LOGIN,Administrator,98.104.47.170,Remote,0xc000006a,Special privileges assigned
+2025-09-14 17:45:01,win-server1,4624,LOGOFF,John,138.227.231.212,Interactive,0x0,User logoff

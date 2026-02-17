@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Copilot | Industrial Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: #020617; color: #f8fafc; font-family: 'Courier New', monospace; }
+        .cyber-card { background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(10px); border: 1px solid #334155; }
+        .neon-text { color: #22c55e; text-shadow: 0 0 10px #22c55e; }
+        .glow-button { background: #22c55e; color: #020617; font-weight: bold; transition: all 0.3s; }
+        .glow-button:hover { box-shadow: 0 0 20px #22c55e; transform: scale(1.02); }
+        .loading { display: none; }
+        .loading.show { display: inline-block; }
+        .card-critical { border-color: #ef4444; background: rgba(127, 29, 29, 0.3); }
+        .card-high { border-color: #f97316; background: rgba(124, 45, 18, 0.3); }
+    </style>
+</head>
+<body class="p-10">
+    <div class="max-w-6xl mx-auto">
+        <div class="flex justify-between items-center mb-8">
+            <div>
+                <h1 class="text-5xl font-bold neon-text">🛡️ Cybersecurity Copilot</h1>
+                <p class="text-slate-400 mt-2">Industrial Log Triage & AI Analysis</p>
+            </div>
+            <div class="text-right">
+                <input type="file" id="fileInput" class="hidden" accept=".csv" onchange="uploadFile()">
+                <button onclick="document.getElementById('fileInput').click()" class="glow-button px-6 py-2 rounded-lg">
+                    Upload Logs (.CSV)
+                </button>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="cyber-card card-critical p-6 rounded-xl text-center">
+                <h3 class="text-red-500 font-bold text-xs uppercase">🚨 Critical Threats</h3>
+                <p id="criticalCount" class="text-4xl font-black text-white mt-2">0</p>
+            </div>
+            <div class="cyber-card card-high p-6 rounded-xl text-center">
+                <h3 class="text-orange-500 font-bold text-xs uppercase">⚠️ High Alerts</h3>
+                <p id="highCount" class="text-4xl font-black text-white mt-2">0</p>
+            </div>
+            <div class="cyber-card p-6 rounded-xl text-center border-green-600">
+                <h3 class="text-green-500 font-bold text-xs uppercase">✅ Normal Traffic</h3>
+                <p id="normalCount" class="text-4xl font-black text-white mt-2">0</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="cyber-card p-6 rounded-xl col-span-1">
+                <h2 class="text-xl font-semibold mb-4 text-slate-300">⚙️ Investigation</h2>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm mb-2 text-slate-400">Target Attack Index:</label>
+                        <input type="number" id="rowIndex" value="0" class="w-full p-2 bg-slate-800 border border-slate-600 rounded text-white">
+                    </div>
+                    <button id="analyzeBtn" class="glow-button w-full py-2 rounded-lg">Start AI Analysis</button>
+                </div>
+            </div>
+
+            <div class="cyber-card p-6 rounded-xl col-span-1 lg:col-span-2">
+                <h2 class="text-xl font-semibold mb-4 neon-text">📊 SOC Insights</h2>
+                <div id="loadingSpinner" class="loading text-center py-8">
+                    <p class="animate-pulse text-red-500">Decrypting network patterns...</p>
+                </div>
+                <div id="resultsContainer" class="space-y-4 hidden">
+                    <div class="bg-red-900/20 border-l-4 border-red-500 p-4 rounded">
+                        <h3 class="text-xs font-bold text-red-400">Identified Threat:</h3>
+                        <p id="attackType" class="text-white font-mono text-lg">N/A</p>
+                    </div>
+                    <div class="bg-slate-800/50 p-4 rounded border border-slate-700">
+                        <h3 class="text-xs font-bold text-green-400 mb-2">AI Analysis Report:</h3>
+                        <p id="analysis" class="text-slate-300 text-sm whitespace-pre-wrap">N/A</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function uploadFile() {
+            const fileInput = document.getElementById('fileInput');
+            
+            // Check if file was selected
+            if (!fileInput.files || !fileInput.files[0]) {
+                alert("Please select a CSV file first!");
+                return;
+            }
+            
+            const formData = new FormData();
+            formData.append('file', fileInput.files[0]);
+
+            try {
+                const response = await fetch('/upload', { method: 'POST', body: formData });
+                const data = await response.json();
+                
+                if(response.ok) {
+                    document.getElementById('criticalCount').innerText = data.critical;
+                    document.getElementById('highCount').innerText = data.high;
+                    document.getElementById('normalCount').innerText = data.normal;
+                    alert("✅ Logs Triage Complete!\n\nCritical: " + data.critical + "\nHigh: " + data.high + "\nNormal: " + data.normal);
+                } else {
+                    alert("❌ Upload Error: " + (data.error || "Unknown error"));
+                }
+            } catch (error) {
+                alert("❌ Connection Error: " + error.message);
+            }
+        }
+
+        document.getElementById('analyzeBtn').addEventListener('click', async () => {
+            const index = document.getElementById('rowIndex').value;
+            const spinner = document.getElementById('loadingSpinner');
+            const results = document.getElementById('resultsContainer');
+            
+            spinner.classList.add('show');
+            results.classList.add('hidden');
+
+            const response = await fetch('/analyze', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ index: parseInt(index) })
+            });
+
+            const data = await response.json();
+            spinner.classList.remove('show');
+            results.classList.remove('hidden');
+            
+            document.getElementById('attackType').innerText = data.attack_type;
+            document.getElementById('analysis').innerText = data.analysis;
+        });
+    </script>
+</body>
+</html>

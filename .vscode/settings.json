@@ -1,0 +1,16 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\application\\.venv\\Scripts\\python.exe",
+  "python.pythonPath": "${workspaceFolder}\\application\\.venv\\Scripts\\python.exe",
+
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}\\application"
+  ],
+
+  "python.languageServer": "Pylance",
+
+  "python.analysis.enabled": false,
+  "python.analysis.typeCheckingMode": "off",
+
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "python-envs.pythonProjects": []
+}
